@@ -28,7 +28,7 @@ SERVER_PORT=8080
 ```
 
 
-### 현재 .env
+### RDS 연결을 위한 .env
 ```
 #Local environment values loaded by Spring from .env
 #Host-run Spring can use localhost here.
@@ -54,3 +54,38 @@ OLLAMA_BASE_URL=http://host.docker.internal:11434
 
 SERVER_PORT=8080
 ```
+
+
+
+### 현재 .env
+```
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
